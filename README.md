@@ -86,4 +86,4 @@ Isolation Forest identifies unusual transactions, not confirmed fraud. Its anoma
 
 ## Author
 
-**Rupam Banerjee**
+MCA Student | Aspiring AI & Machine Learning Engineer
