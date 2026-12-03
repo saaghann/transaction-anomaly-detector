@@ -7,7 +7,6 @@ df = pd.read_csv("data/creditcard.csv")
 # Display basic information
 print("========== DATASET OVERVIEW ==========")
 print("Dataset Shape:", df.shape)
-
 print("\n========== FIRST 5 RECORDS ==========")
 print(df.head())
 
