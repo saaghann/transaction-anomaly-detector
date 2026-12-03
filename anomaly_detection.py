@@ -25,7 +25,6 @@ print(df["Class"].value_counts())
 print("\n========== FRAUD PERCENTAGE ==========")
 print(df["Class"].value_counts(normalize=True) * 100)
 
-
 import pandas as pd
 
 # Load the credit card transaction dataset
