@@ -4,7 +4,6 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 # Load the credit card transaction dataset
 df = pd.read_csv("data/creditcard.csv")
-
 # Display basic information
 print("========== DATASET OVERVIEW ==========")
 print("Dataset Shape:", df.shape)
